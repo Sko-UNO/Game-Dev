@@ -2,7 +2,7 @@ class Level02 extends Scene{
 	constructor(){
 		super()
 		this.instantiate(new TimerGameObject(), new Vector2(20, 50))
-		this.instantiate(new MainGameObject(), new Vector2(-200, 700))
+		let mainGameObject = this.instantiate(new MainGameObject(), new Vector2(-200, 700))
 		
 		this.instantiate(new GroundGameObject(), new Vector2(0, 800))
 		this.instantiate(new SplitterGameObject(), new Vector2(-25, 0))
@@ -42,7 +42,8 @@ class Level02 extends Scene{
 			new Vector2(100, 10),
 			new Vector2(0, 10),
 		]
-		
+		let core = this.instantiate(new MainGameObjectBody, new Vector2(0, 0))
+		core.transform.setParent(mainGameObject.transform)
 		
 		this.instantiate(new LevelControllerGameObject())
 	}

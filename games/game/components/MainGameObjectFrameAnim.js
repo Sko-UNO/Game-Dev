@@ -1,0 +1,3 @@
+class MainGameObjectFrameAnim extends Component{
+	
+}
