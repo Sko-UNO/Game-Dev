@@ -43,9 +43,9 @@ class EnemyGameObject extends GameObject{
 		
 		const behaviorTree = new BehaviorTree()
 		//behaviorTree.root = new BTDoNothing()
-		//behaviorTree.root = new BTDMove(-100, 2)
+		//behaviorTree.root = new BTMove(-100, 2)
 		
-		const sequence = new BTSequence([new BTDMove(-100, 2), new BTDMove(100, 2)])
+		const sequence = new BTSequence([new BTMove(-100, 2), new BTMove(100, 2)])
 		const fireSequence = new BTSequence([new BTWait(1.25), new BTFire()])
 		behaviorTree.root = new BTParallel([sequence, fireSequence])
 		this.addComponent(behaviorTree)

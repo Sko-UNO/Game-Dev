@@ -44,6 +44,11 @@ class Level02 extends Scene{
 		]
 		let core = this.instantiate(new MainGameObjectBody, new Vector2(0, 0))
 		core.transform.setParent(mainGameObject.transform)
+		let core2 = this.instantiate(new MainGameObjectBody, new Vector2(0, 0))
+		core2.transform.setParent(mainGameObject.transform)
+		core2.getComponent(MainGameObjectAnim).rotate = -1.7
+		let coreFrame = this.instantiate(new MainGameObjectFrame, new Vector2(0, 0))
+		coreFrame.transform.setParent(mainGameObject.transform)
 		
 		this.instantiate(new LevelControllerGameObject())
 	}

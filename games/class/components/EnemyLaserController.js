@@ -1,4 +1,4 @@
-class LaserController extends Component{
+class EnemyLaserController extends Component{
 	update(){
 		this.transform.position.y += Time.deltaTime * 200
 		

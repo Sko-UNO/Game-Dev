@@ -15,12 +15,6 @@ class LevelButtonController extends Component{
 		instantiate(levelButtonBot, new Vector2(0, 100).plus(this.transform.position.clone()))
 		instantiate(levelButtonLeft, this.transform.position.clone())
 		instantiate(levelButtonRight, new Vector2(100, 0).plus(this.transform.position.clone()))
-		
-		let levelButtonText = new GameObject("LevelOneText", [], "UI")
-		levelButtonText.addComponent(new TextLabel(), {fillStyle: "black", font:"30px Times"})
-		instantiate(levelButtonText, new Vector2(50, 58).plus(this.transform.position.clone()))
-		levelButtonText.getComponent(TextLabel).text = "1"
-		levelButtonText.getComponent(TextLabel).textAlign = "center"
 	}
 	fixedUpdate(){
 		this.hover = false

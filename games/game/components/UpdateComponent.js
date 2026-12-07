@@ -28,7 +28,7 @@ class UpdateComponent extends Component{
 		if(Input.keysDownThisFrame.includes("l"))
 			SceneManager.loadScene(Level02)
 
-		this.gravity += .1
+		this.gravity += 6 * Time.deltaTime
 		this.transform.position.y += this.gravity * Time.deltaTime * this.speed
 
 		
@@ -45,7 +45,7 @@ class UpdateComponent extends Component{
 			}
 		}
 		this.lastFrameY = this.transform.position.y
-		this.counter ++
+		this.counter += Time.deltaTime
 		
 		Camera.main.transform.position.y = this.transform.position.clone().y
 	}

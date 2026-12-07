@@ -2,7 +2,7 @@ class MainGameObject extends GameObject{
 	constructor(){
 		super("Main", ["Player"], "character")
 		this.addComponent(new UpdateComponent())
-		this.addComponent(new Polygon(), {fillStyle:"Gold", points:[
+		this.addComponent(new Polygon(), {fillStyle:"#0000", points:[
 			new Vector2(0, -20),
 			new Vector2(-20, 0),
 			new Vector2(0, 20),
@@ -20,5 +20,6 @@ class MainGameObject extends GameObject{
 		]})
 		this.addComponent(new Collider())
 		this.addComponent(new RigidBody())
+		
 	}
 }

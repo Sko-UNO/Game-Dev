@@ -36,7 +36,7 @@ class BTWait{
 		this.reset()
 	}
 	update(gameObject){
-		if (Time.time > this.startTime = this.duration) {
+		if (Time.time > this.startTime + this.duration) {
 			return BehaviorTree.SUCCEEDED
 		}
 		return BehaviorTree.RUNNING
@@ -49,10 +49,10 @@ class BTParallel{
 	constructor(children){
 		this.children = children
 	}
-	update{gameObject}{
+	update(gameObject){
 		this.children.forEach(c=>c.update(gameObject))
 	}
 	reset(){
-		this.children.forEach(c=>c.reset()))
+		this.children.forEach(c=>c.reset())
 	}
 }
